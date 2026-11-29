@@ -1,0 +1,2 @@
+SetEnv APP_BASE_URL "http://localhost/patient%20system"
+SetEnv MAIL_FROM "akelloflorence690@gmail.com"

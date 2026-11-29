@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Floridah Healthcare",
+    "slug": "floridah-health-care",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/floridah-healthcare-logo.png",
+    "android": {
+      "package": "com.floridah.healthcare",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/floridah-healthcare-logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "usesCleartextTraffic": true
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sharing"
+    ]
+  }
+}
